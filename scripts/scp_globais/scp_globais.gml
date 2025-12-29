@@ -1,0 +1,10 @@
+global.pontos = 0;
+global.lista_pontos = [100,200,300,400,500,600]
+global.level = 1;
+global.morreu = false;
+global.destino = noone;
+global.coletaveis = 0;
+global.limite_star = 0;
+global.itens_bloqueados = [false,true,true];
+global.sprite_player = spr_nave_rosa
+global.efeitos_on = true;
